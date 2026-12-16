@@ -60,7 +60,7 @@ const AddTask = ({ onAdd }) => {
       </div>
       
       <button type="submit" className="btn btn-block success">
-        {t("adicionar")}
+        {t("adicionar - task- teste com IA")}
       </button>
       
       <Modal
