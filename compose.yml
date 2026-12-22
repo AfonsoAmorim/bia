@@ -12,8 +12,8 @@ services:
       - redis
     environment:
       DB_USER: postgres
-      DB_PWD: postgres
-      DB_HOST: database
+      DB_PWD: tLqo586oTJVddFF91hDH
+      DB_HOST: bia-p.cil604csyyc6.us-east-1.rds.amazonaws.com 
       DB_PORT: 5432
       # RUN_MIGRATIONS: true   # aplica as migrations ao subir (útil com banco privado)
       ## NAO PRECISA NA IMERSÃO DAQUI PRA BAIXO ## 
