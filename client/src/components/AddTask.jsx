@@ -60,7 +60,7 @@ const AddTask = ({ onAdd }) => {
       </div>
       
       <button type="submit" className="btn btn-block success">
-        {t("ADD - TASK - ALB")}
+        {t("ADD - TASK - COM CODEPIPELINE")}
       </button>
       
       <Modal
